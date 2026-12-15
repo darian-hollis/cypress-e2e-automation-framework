@@ -33,4 +33,4 @@ npm run cy:open        # interactive runner
 npm test               # headless run
 ```
 
-The same test cases are also available in Python with Playwright: [playwright-python-e2e-automation](https://github.com/darian-hollis/playwright-python-e2e-automation).
+The same test cases are also available in Python with Playwright: [playwright-pytest-automation-framework](https://github.com/darian-hollis/playwright-pytest-automation-framework).
